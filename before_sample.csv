@@ -1,0 +1,9 @@
+Order ID, Customer Name, Email, Order Date, Product, Quantity, Unit Price, City 
+1001, Maya Chen, MAYA.CHEN@example.com, 2025-01-05, Notebook, 2, $4.50, Seattle 
+1002, Jordan Lee, jordan.lee@example.com, 01/06/2025, Pen Set, 1, $8.00, Seattle 
+1003, Sam Rivera, , 2025-01-07, Desk Lamp, 1, $24.99, Portland 
+1004, Avery Patel, avery.patel@example.com, 2025-01-08, Notebook, 0, $4.50, Portland 
+1005, Noah Brooks, noah.brooks@example.com, 2025-01-09, Pen Set, 3, $8.00, Salem 
+1006, Jordan Lee, jordan.lee@example.com, 01/06/2025, Pen Set, 1, $8.00, Seattle 
+1007, Quinn Davis, quinn.davis@example.com, 2025-01-11, Desk Lamp, 2, $24.99, Salem 
+1008, Taylor Kim, taylor.kim@example.com, 2025-01-12, Notebook, 1, $4.50, Portland
