@@ -24,9 +24,9 @@ Tasks completed:
 - Organized the data into clear columns
 
 Potential Files:
-- [Original sample data](examples/before_sample.csv)
-- [Cleaned sample data](examples/after_sample.csv)
-- [Process documentation](documentation/data_entry_process.md)
+- [Original sample data](before_sample.csv)
+- [Cleaned sample data](after_sample.csv)
+- [Process documentation](data_entry_process.md)
 
 ## Potential Tools Used
 - Microsoft Excel
